@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>“Necesito contarte”: una historia de reparación | Clara Penacino</title>
+<meta name="description" content="Con “Necesito contarte. Cartas a Manuel Puig y a los suyos” Patricia Bargero hace una lectura y reivindicación del autor en su tierra, a la vez que cruza su propia biografía con la de Manuel.">
+<meta property="og:title" content="“Necesito contarte”: una historia de reparación">
+<meta property="og:image" content="../img/notas/patricia-1.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500;1,700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+
+:root{--navy:#1F2E44;--paper:#F4F2EF;--ink:#141414;--stone:#bdb8b2;--mute:#5a5a5a;--camel:#B08A5B;--sky:#DCE3EC;--serif:"Cormorant Garamond",Georgia,serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--camel);outline-offset:3px}
+h1,h2,h3,.logo{font-family:var(--serif);font-weight:700;line-height:1.02;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:16px 24px;background:rgba(244,242,239,.93);backdrop-filter:blur(8px)}
+.logo{font-size:26px;text-decoration:none}
+nav{display:flex;gap:24px;font-size:15px}
+nav a{text-decoration:none;border-bottom:2px solid transparent}
+nav a:hover{border-color:var(--camel)}
+.foto{margin:0;background:var(--stone);color:var(--ink);position:relative;display:flex;align-items:flex-end;font-size:13px}
+.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.foto span{position:relative;padding:12px}
+.hero{background:var(--navy);color:var(--paper);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.35fr 1fr;gap:56px;align-items:center;padding-top:64px;padding-bottom:88px}
+.hero .kicker{font:italic 500 22px var(--serif);color:var(--camel);margin:0 0 20px}
+.hero h1{font-size:clamp(52px,9.5vw,124px);letter-spacing:-.025em}
+.hero h1 em{color:var(--camel);font-weight:500}
+.hero p.sub{font-size:19px;margin:28px 0 0;max-width:34ch}
+.hero .foto{aspect-ratio:4/5;box-shadow:18px 18px 0 var(--camel)}
+.marquee{background:var(--camel);color:var(--ink);overflow:hidden;white-space:nowrap;padding:14px 0;font:italic 500 32px var(--serif)}
+.track{display:inline-block;animation:run 30s linear infinite}
+.track span{margin:0 22px}
+@keyframes run{to{transform:translateX(-50%)}}
+.sec{padding:100px 0}
+.num{font:italic 500 22px var(--serif);color:var(--camel);display:block;margin-bottom:8px}
+h2{font-size:clamp(46px,8vw,100px);letter-spacing:-.02em;margin-bottom:44px}
+.sobre{display:grid;grid-template-columns:1fr 1.3fr;gap:72px;align-items:center}
+.sobre .pic{position:relative}
+.sobre .pic::before{content:"";position:absolute;inset:24px -24px -24px 24px;background:var(--sky)}
+.sobre .foto{aspect-ratio:3/4;transform:rotate(-2deg);position:relative}
+.lead{font:500 clamp(28px,3.6vw,40px)/1.3 var(--serif);margin:0 0 24px;color:var(--navy)}
+.sobre p{max-width:56ch;margin:0 0 16px}
+.notas{background:var(--sky)}
+.nrow{display:grid;grid-template-columns:64px 1fr auto;gap:20px;align-items:baseline;padding:24px 16px;border-top:1px solid var(--navy);text-decoration:none;transition:background .25s,color .25s,padding .25s}
+a.nrow:hover{background:var(--navy);color:var(--paper);padding-left:32px}
+.nrow .n{font:italic 500 20px var(--serif);color:var(--camel)}
+.nrow .t{font:700 clamp(26px,3.4vw,40px)/1.1 var(--serif)}
+.nrow .t small{display:block;font:400 15px/1.4 Inter,sans-serif;margin-top:6px;opacity:.75}
+.nrow .tag{font-size:13px;border:1px solid currentColor;border-radius:99px;padding:4px 14px;white-space:nowrap}
+.nrow.pronto{opacity:.55}
+.nrow.pronto .t{font-style:italic;font-weight:500}
+.foto-sec{background:var(--navy);color:var(--paper)}
+.fotos{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.fotos .foto{min-height:360px;overflow:hidden}
+.fotos .a{grid-column:span 4;min-height:480px}.fotos .b{grid-column:span 2;min-height:480px}
+.fotos .c{grid-column:span 2}.fotos .d{grid-column:span 4}
+.fotos .foto img{filter:grayscale(1);transition:filter .5s,transform .8s}
+.fotos .foto:hover img{filter:none;transform:scale(1.04)}
+.contacto{text-align:left}
+.mail{display:inline-block;font:700 clamp(28px,6vw,72px)/1.1 var(--serif);text-decoration:none;border-bottom:6px solid var(--camel);word-break:break-all}
+.mail:hover{color:var(--navy)}
+.redes{display:flex;gap:12px;flex-wrap:wrap;margin-top:36px}
+.redes a{border:2px solid var(--navy);border-radius:99px;padding:10px 24px;text-decoration:none;font-weight:600}
+.redes a:hover{background:var(--navy);color:var(--paper)}
+footer{background:var(--navy);color:var(--paper);padding:24px;text-align:center;font-size:13px}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.track{animation:none}.js .rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media(max-width:760px){
+.hero .wrap{grid-template-columns:1fr;gap:48px;padding-bottom:72px}
+.hero .foto{box-shadow:12px 12px 0 var(--camel);margin-right:12px}
+.sec{padding:64px 0}
+.sobre{grid-template-columns:1fr;gap:56px}
+.nrow{grid-template-columns:40px 1fr;gap:10px 12px}
+.nrow .tag{grid-column:2;justify-self:start}
+.fotos .a,.fotos .b,.fotos .c,.fotos .d{grid-column:span 6;min-height:320px}
+nav{gap:16px}
+.marquee{font-size:22px}
+}
+/* pagina de nota */
+.nota{max-width:720px;margin:0 auto;padding:40px 24px 80px}
+.nota .cat{font-size:15px;color:var(--navy);text-decoration:none;border-bottom:2px solid var(--navy)}
+.nota h1{font-size:clamp(32px,5vw,50px);margin:18px 0 18px;letter-spacing:-.01em}
+.nota .bajada{font:italic 500 22px/1.35 var(--serif);color:var(--navy);margin:0 0 18px}
+.nota .firma{font-size:14px;color:var(--mute);margin:0 0 36px}
+.nota .texto p{font-size:17px;line-height:1.65;margin:0 0 18px}
+.nota .texto h2{font-size:30px;margin:36px 0 14px}
+.nota blockquote{margin:14px 0 14px;padding-left:16px;border-left:3px solid var(--navy);font:italic 500 20px/1.4 var(--serif)}
+.nota figure{margin:36px 0}
+.nota figure.foto{display:block;position:relative;background:none}
+.nota figure.foto img{position:static;display:block;width:100%;height:auto}
+.nota figcaption{font-size:14px;line-height:1.4;color:var(--mute);margin:-32px 0 30px}
+.nota .volver{display:inline-block;margin-top:40px;font-weight:600}
+
+
+.fx{margin-top:34px;max-width:560px;display:grid;gap:14px}
+.fx label{font:500 12px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);display:grid;gap:6px}
+.fx input,.fx textarea{font:400 16px Inter,sans-serif;color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--navy);padding:8px 0;border-radius:0;width:100%;box-sizing:border-box}
+.fx textarea{min-height:110px;resize:vertical;border:1px solid var(--navy);padding:10px}
+.fx input:focus,.fx textarea:focus{outline:2px solid var(--camel);outline-offset:2px}
+.fx button{justify-self:start;font:600 13px Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase;background:var(--navy);color:var(--paper);border:0;padding:14px 28px;cursor:pointer}
+.fx button:hover{background:var(--camel)}
+.fx button:disabled{opacity:.6;cursor:default}
+.fx .hp{position:absolute;left:-9999px}
+.fx .ok{font:italic 500 22px var(--serif);color:var(--navy)}
+.fx .err{color:#8a2b2b;font-size:14px}
+.fx .opc{display:flex;gap:10px;flex-wrap:wrap}
+.fx .opc label{display:inline-flex;align-items:center;gap:0;letter-spacing:.1em}
+.fx .opc input{position:absolute;opacity:0;width:0}
+.fx .opc span{border:1px solid var(--navy);padding:9px 18px;cursor:pointer;color:var(--navy);font-size:12px}
+.fx .opc input:checked+span{background:var(--navy);color:var(--paper)}
+.fx .opc input:focus-visible+span{outline:2px solid var(--camel);outline-offset:2px}
+.sub{margin:56px 0 0;padding-top:28px;border-top:1px solid var(--stone)}
+.sub h3{font:700 28px/1.1 var(--serif);margin:0 0 6px;color:var(--navy)}
+.sub p.t{margin:0;color:var(--mute);font-size:14px}
+.shr{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.shr a,.shr button{font:500 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--navy);background:transparent;border:1px solid var(--navy);padding:10px 16px;cursor:pointer}
+.shr a:hover,.shr button:hover{background:var(--navy);color:var(--paper)}
+</style>
+</head>
+<body>
+<header>
+<a class="logo" href="../index.html">Clara Penacino</a>
+<nav><a href="../index.html#sobre-mi">Sobre mí</a><a href="../index.html#notas">Notas</a><a href="../index.html#fotografia">Fotografía</a><a href="../index.html#contacto">Contacto</a></nav>
+</header>
+<main>
+<article class="nota">
+<a class="cat" href="../index.html#notas">Cultura</a>
+<h1>“Necesito contarte”: una historia de reparación</h1>
+<p class="bajada">Con “Necesito contarte. Cartas a Manuel Puig y a los suyos” Patricia Bargero hace una lectura y reivindicación del autor en su tierra, a la vez que cruza su propia biografía con la de Manuel.</p>
+<p class="firma">Por Clara Penacino · <time datetime="2026-11-28">28 de noviembre de 2026</time></p>
+
+<figure class="foto"><img src="../img/notas/patricia-1.jpg" alt="Patricia Bargero, autora de Necesito contarte" onerror="this.remove()"></figure>
+<figcaption>Patricia Bargero recorre su vida y la de Manuel Puig a través de 25 cartas. Fuente: Editorial Sigilo.</figcaption>
+
+<div class="texto">
+<p>En Bunge, el pueblo de Patricia Bargero, y el mío, todos sabemos quién es ella, y hoy también, gracias a ella, sabemos quién es Manuel Puig. Patricia en su libro hace una reconstrucción de la vida de Puig, sobre todo de esos primeros años en General Villegas, ciudad del partido al cual pertenece Bunge, pero también, cuenta su propia historia. Una vida que, como la de Manuel, estuvo atravesada por el dolor, la muerte y por un deseo intenso de vivir. Esa pulsión de vida, dice Patricia, que llevamos dentro y nos mantiene aún en las peores condiciones.</p>
+<p>Patricia con solo veintiún años sufrió un accidente automovilístico, mordió una banquina con el auto en el que viajaba a Bunge, trayendo de Buenos Aires su trajecito del civil, porque faltaba solo un mes para que se casara. A causa de ese accidente, Patricia queda cuadripléjica, pero también, en ese momento, como ella misma cuenta en su libro, decide que quiere vivir, como sea.</p>
+<p>Luego de una larga recuperación en Buenos Aires, se radica en Villegas, donde empieza a trabajar en la biblioteca municipal. Conversando con Patricia me cuenta:</p>
+<blockquote>“Yo un poco leí a Puig en realidad por vergüenza. Tenía cerca de 25 años, estaba trabajando en la biblioteca pública, una biblioteca que se había creado sobre el cine español, al que Puig iba todos los días, una biblioteca que se creó en el año 35, así que Manuel ya iba en aquel momento, y yo estoy repitiendo las mismas cosas que dice todo el mundo de él, entonces dije: Leámoslo, veamos de qué habla este tipo, ¿no?”.</blockquote>
+<p>La realidad era, que en General Villegas, a Puig no se lo trataba o mencionaba como el premiado autor que era, y orgullosos de que sea hijo de esas tierras, todo lo contrario, se lo despreciaba, se lo trataba como un traidor, como “un monstruo que había manchado el lugar que le dio origen” dice Bargero en su libro.</p>
+<p>Esa Patricia de 25 años que empezó a leer a Puig por vergüenza, inmediatamente sintió un sacudón. Ella cuando lee, lo hace desde el cuerpo, y Manuel ciertamente la atravesó, le dio un shock violento como ella misma dice, un “sacudón impresionante” que le hizo decir:</p>
+<blockquote>“Epa, acá hay que mirar otras cosas. ¿Qué es lo que estás dejando de ver? ¿vos, acá, en este pueblo o en otro pueblo? ¿qué construcción social estamos haciendo? Lo que me dio, fue un sentido para trabajar en esa línea de reaccionemos, hagamos algo con todo esto”.</blockquote>
+<p>“Necesito contarte” va capítulo a capítulo brindando una carta distinta. Cartas dirigidas a Manuel, a su familia, y hasta a sus personajes. Patricia en cada una de ellas repasa el vínculo de Manuel con cada uno de los destinatarios de esos textos tan llenos de verdades, muchas de ellas ocultas, cartas llenas de dolor, de violencia y de secretos.</p>
+<p>Patricia me cuenta de su accidente, y cómo ese es un proceso que ella tiene trabajado, y que no le costó hablar de eso en el libro, porque en definitiva “ese proceso me trajo a esta que soy.” Pero hay un dolor que, sí tiene, y que este libro, en puntual una de estas cartas, le llevó a detenerse en su propia historia y revisar. Es la carta escrita a la madre de Puig, mejor dicho, a Mita, el personaje que representa a la mamá de Manuel en el libro “La traición de Rita Hayworth”, el medio que utiliza Patricia para trabajar, procesar, sanar su propia historia.</p>
+<p>En dicho capítulo, aparece el dolor de un hijo perdido, en realidad de dos hijos. Uno, el hermano de Manuel, el cual Male, la mamá de Manuel, perdió al día siguiente de dar a luz. El otro, la hermanita de tan solo seis meses que Patricia perdió cuando tenía siete años. Ella me cuenta que escribir ese capítulo, fue lo más difícil de escribir de todo el libro. Ese capítulo, esa carta, la hizo encontrarse con el dolor de Male, pero con el dolor de su mamá también. Ella misma dice “No había elaborado ese duelo. Escribiendo entendía cosas que no había entendido en 60 y pico de años que tengo”.</p>
+<p>Ese proceso de reconstrucción, aceptación y reparación de su historia, es lo que va haciendo también con Manuel. Alberto Giordano, investigador de la obra de Puig, en un ensayo sobre los comienzos de la literatura del autor, recuerda a través de Barthes que “toda relación con una voz es por fuerza amorosa”. Esa voz amorosa es la que usa Patricia para hablarle a Manuel, pero es la escucha, que a Villegas le faltó para leerlo a Puig. Es una lectura que, en realidad, el pueblo nunca hizo de su propio autor, del autor que, en “Boquitas pintadas”, trajo a ese “Coronel Vallejos” como una referencia a las miserias que suceden en los pueblos, en todos los pueblos. Pero una referencia, que solo el que se tomó el trabajo de leer a Puig, despojado de las voces y prejuicios de los que lo llamaban “chismoso”, pudo entender.</p>
+<p>Manuel incontables veces, aclaró que de las personas de General Villegas tomaba varias figuras y las fundía en una. Él solo tomó a un joven de Villegas, Danilo, porque lo había impactado mucho, dado que había muerto joven y era muy bello y amable. Pero él necesitaba un donjuán para su novela, un villano, como dice Patricia un “machista y maltratador, como los que él veía que eran contemporáneos a él”, entonces le puso las características físicas de Danilo.</p>
+<p>Pero la gente de su propio pueblo no lo escuchó, en Villegas no consideraban los libros de Puig de ficción, y el repudio fue tanto, que cuando se estrenó la película Boquitas pintadas en todo el país, en uno de los lugares donde se prohibió su reproducción fue en General Villegas, la tierra de Manuel.</p>
+<p>Cuando Patricia leyó a Puig fue fundamental para ponerla frente al espejo, ese espejo que nos cuestiona y nos pregunta ¿de dónde nos vienen nuestras violencias? Puig nos mueve a hablar de esto que nadie está hablando, de eso que pasa en nuestros pueblos y que tapamos bajo la alfombra. De esas violencias, el machismo, las diferencias sociales, las miserias humanas que en los pueblos aún hoy no se reparan.</p>
+<p>Estas realidades que, así como en los libros de Puig, en el de Patricia también quedan tan bien retratadas, como, por ejemplo, en una de las cartas que ella le escribe al personaje de 13 años que sufre un abuso por parte de Juan Carlos Etchepare, el personaje principal de “Boquitas pintadas”. En la carta, Patricia cuenta que, en Villegas en el 2010, otra chica de 14 años, fue abusada, en este caso por tres adultos. Este caso, como bien dice Patricia en su libro “hizo que el pueblo mostrara su verdadero rostro”, ya que se realizó una convocatoria y una marcha a favor de los propios abusadores. “La miseria se descolgaba por todos lados” aclara Patricia, esas mismas miserias que vemos a nuestro alrededor y sobre las cuales elegimos “hacernos los tontos”.</p>
+<p>En Villegas, gracias al trabajo de Patricia, la biblioteca y muchos otros, hace más de 20 años que la imagen de Manuel Puig ya no es la del traidor del pueblo, sino la del referente de la literatura y nuestra cultura que realmente es, pero “Necesito contarte”, nos trae otra invitación, a ver con ojos bien abiertos lo que pasa en nuestros pueblos, ser conscientes y reaccionar y poder así, dejar de decir, que “es todo puro chisme”.</p>
+
+</div>
+
+<section class="sub" aria-labelledby="cmt">
+<h3 id="cmt">Compartí esta nota</h3>
+<p class="t">Si te sirvió, mandásela a alguien.</p>
+<div class="shr" id="shr">
+<a data-s="wa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+<button type="button" id="ig">Instagram</button>
+<a data-s="fb" href="#" target="_blank" rel="noopener">Facebook</a>
+<a data-s="x" href="#" target="_blank" rel="noopener">X</a>
+<button type="button" id="cp">Copiar enlace</button>
+<button type="button" id="ns" hidden>Más opciones</button>
+</div>
+</section>
+<section class="sub" aria-labelledby="cm2">
+<h3 id="cm2">¿Qué te pareció?</h3>
+<p class="t">Tu mensaje me llega por mail y lo leo yo.</p>
+<form class="fx" action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="99a30f94-21e9-4c2f-8b36-8b288004fbe2">
+<input type="hidden" name="subject" value="Comentario en la nota: Necesito contarte">
+<input type="hidden" name="from_name" value="Web Clara Penacino">
+<input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="opc" role="radiogroup" aria-label="Valoración">
+<label><input type="radio" name="valoracion" value="Me gustó"><span>Me gustó</span></label>
+<label><input type="radio" name="valoracion" value="No me gustó"><span>No me gustó</span></label>
+</div>
+<label>Nombre<input type="text" name="name" required autocomplete="name"></label>
+<label>Email (opcional)<input type="email" name="email" autocomplete="email"></label>
+<label>Comentario<textarea name="message" required></textarea></label>
+<button type="submit">Enviar</button>
+<div class="msg" role="status" aria-live="polite"></div>
+</form>
+</section>
+<a class="volver" href="../index.html#notas">Volver a las notas</a>
+</article>
+</main>
+<footer>© Clara Penacino</footer>
+
+<script>
+(function(){
+document.querySelectorAll('form.fx').forEach(function(f){
+f.addEventListener('submit',function(e){
+e.preventDefault();
+var b=f.querySelector('button'),m=f.querySelector('.msg');
+b.disabled=true;m.className='msg';m.textContent='Enviando…';
+fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)})
+.then(function(r){return r.json()}).then(function(d){
+if(d.success){f.innerHTML='<p class="ok">Gracias. Ya me llegó tu mensaje.</p>'}
+else{throw new Error()}
+}).catch(function(){b.disabled=false;m.className='msg err';m.textContent='No se pudo enviar. Probá de nuevo o escribime a clarapenacino@gmail.com.'});
+});});
+})();
+</script>
+
+<script>
+(function(){
+var u=encodeURIComponent(location.href),t=encodeURIComponent(document.title);
+var m={wa:'https://wa.me/?text='+t+'%20'+u,fb:'https://www.facebook.com/sharer/sharer.php?u='+u,x:'https://twitter.com/intent/tweet?text='+t+'&url='+u};
+document.querySelectorAll('#shr [data-s]').forEach(function(a){a.href=m[a.dataset.s]});
+var cp=document.getElementById('cp');
+cp.addEventListener('click',function(){
+if(navigator.clipboard){navigator.clipboard.writeText(location.href).then(function(){cp.textContent='¡Enlace copiado!'})}
+else{prompt('Copiá el enlace:',location.href)}
+});
+var ig=document.getElementById('ig');
+ig.addEventListener('click',function(){
+var go=function(){ig.textContent='Enlace copiado: pegalo en tu story o mensaje';window.open('https://www.instagram.com/','_blank','noopener')};
+if(navigator.clipboard){navigator.clipboard.writeText(location.href).then(go,function(){prompt('Copiá el enlace y pegalo en Instagram:',location.href)})}
+else{prompt('Copiá el enlace y pegalo en Instagram:',location.href)}
+});
+var ns=document.getElementById('ns');
+if(navigator.share){ns.hidden=false;ns.addEventListener('click',function(){navigator.share({title:document.title,url:location.href}).catch(function(){})})}
+})();
+</script>
+</body>
+</html>
